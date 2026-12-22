@@ -1,6 +1,4 @@
-# Case Study 04: Causal-Measurement-IOI-Circuit
-
-## Causal Measurement and Mechanistic Analysis of the Indirect Object Identification Circuit
+# Case Study 04: Causal Measurement and Mechanistic Analysis of the Indirect Object Identification Circuit
 
 The Indirect Object Identification (IOI) circuit in GPT-2 Small provides a compelling case study for examining the opportunities and challenges involved in establishing causal explanations of neural network behaviour. The task involves predicting an indirect object in a structured linguistic context—for example, identifying the appropriate recipient in a sentence such as “When Mary and John went to the store, John gave a drink to…”. Previous mechanistic interpretability research has investigated this behaviour by identifying attention heads, information pathways, and intermediate representations that contribute to the model's prediction. Beyond the identification of a particular circuit, however, IOI offers a useful setting for examining a broader question: how do we measure, validate, and interpret the causal contributions of components within a neural network?
 
